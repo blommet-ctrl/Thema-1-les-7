@@ -1,0 +1,14 @@
+# bestand: app.py
+import streamlit as st
+
+st.title("🛶 Geschiedenis-GPT")
+st.write("Welkom! Stel je vraag over de Vikingen:")
+
+vragen = {
+    "Wat is een drakar?": "Een drakar is een lang Viking-schip dat werd gebruikt voor handel en oorlog.",
+    "Wanneer leefden de Vikingen?": "De Vikingen leefden ongeveer tussen 800 en 1100 na Christus.",
+    "Wat betekent 'Normandische dreiging'?": "Dat betekent dat de Normandiërs dorpen en steden aanvielen in Europa."
+}
+
+vraag = st.selectbox("Kies een vraag:", list(vragen.keys()))
+st.write("💡", vragen[vraag])
